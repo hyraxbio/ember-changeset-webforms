@@ -1,0 +1,1 @@
+{"version":3,"file":"remove-all.js","sources":["../../src/utils/remove-all.js"],"sourcesContent":["export default function removeObjects(array) {\n  array.splice(0, array.length);\n}\n"],"names":["removeObjects","array","splice","length"],"mappings":"AAAe,SAASA,aAAaA,CAACC,KAAK,EAAE;EAC3CA,KAAK,CAACC,MAAM,CAAC,CAAC,EAAED,KAAK,CAACE,MAAM,CAAC;AAC/B;;;;"}
